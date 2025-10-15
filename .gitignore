@@ -1,0 +1,21 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+Assets/_AssetPacks/
+Assets/ThirdParty/
+
+# IDE files
+*.csproj
+*.sln
+*.user
+*.unitypackage
+
+# OS files
+.DS_Store
+Thumbs.db
