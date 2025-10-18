@@ -3,12 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6C26A519-937E-A722-9F6F-F19A00569E68}|Assembly-CSharp-Editor.csproj|c:\\users\\nurgu\\unity_games\\zombie game\\assets\\standard\u002Bassets\\editor\\crossplatforminput\\crossplatforminputinitialize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C26A519-937E-A722-9F6F-F19A00569E68}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\standard\u002Bassets\\editor\\crossplatforminput\\crossplatforminputinitialize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\assets\\scripts\\objects\\getkey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\objects\\getkey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|c:\\users\\nurgu\\unity_games\\zombie game\\assets\\scripts\\objects\\rostrum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\objects\\rostrum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\assets\\scripts\\enemy\\zombiesleeper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\zombiesleeper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\assets\\scripts\\sequence\\destroyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sequence\\destroyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\assets\\scripts\\objects\\getammo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\objects\\getammo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\assets\\scripts\\sequence\\opening.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sequence\\opening.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Standard\u002BAssets\\Editor\\CrossPlatformInput\\CrossPlatformInputInitialize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Standard\u002BAssets\\Editor\\CrossPlatformInput\\CrossPlatformInputInitialize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\assets\\scripts\\player\\playerray.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -25,14 +45,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\assets\\scripts\\gate\\securitygate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gate\\securitygate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\assets\\scripts\\objects\\getkey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\objects\\getkey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\assets\\standard\u002Bassets\\characters\\firstpersoncharacter\\scripts\\firstpersoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|solutionrelative:assets\\standard\u002Bassets\\characters\\firstpersoncharacter\\scripts\\firstpersoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\assets\\scripts\\menu\\deadmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -55,10 +67,6 @@
       "RelativeMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\menu\\auto01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\assets\\scripts\\enemy\\zombiesleeper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\zombiesleeper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\assets\\scripts\\enemy\\enemyai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemyai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -75,16 +83,8 @@
       "RelativeMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\objects\\getpistol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\assets\\scripts\\objects\\getammo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\objects\\getammo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\assets\\scripts\\enemy\\headshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\headshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\assets\\standard\u002Bassets\\particlesystems\\scripts\\firelight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|solutionrelative:assets\\standard\u002Bassets\\particlesystems\\scripts\\firelight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{769DEAFF-6B17-8D77-A130-FE47AC35ED14}|Assembly-CSharp.csproj|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\assets\\scripts\\objects\\getstatue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -189,6 +189,14 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Destroyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Destroyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Standard\u002BAssets\\Characters\\FirstPersonCharacter\\Scripts\\FirstPersonController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Standard\u002BAssets\\Characters\\FirstPersonCharacter\\Scripts\\FirstPersonController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Standard\u002BAssets\\ParticleSystems\\Scripts\\FireLight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Standard\u002BAssets\\ParticleSystems\\Scripts\\FireLight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -198,7 +206,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
@@ -215,7 +223,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 16,
               "Title": "EnemyAI.cs",
               "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Enemy\\EnemyAI.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyAI.cs",
@@ -228,93 +236,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CrossPlatformInputInitialize.cs",
-              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Standard\u002BAssets\\Editor\\CrossPlatformInput\\CrossPlatformInputInitialize.cs",
-              "RelativeDocumentMoniker": "Assets\\Standard\u002BAssets\\Editor\\CrossPlatformInput\\CrossPlatformInputInitialize.cs",
-              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Standard\u002BAssets\\Editor\\CrossPlatformInput\\CrossPlatformInputInitialize.cs",
-              "RelativeToolTip": "Assets\\Standard\u002BAssets\\Editor\\CrossPlatformInput\\CrossPlatformInputInitialize.cs",
-              "ViewState": "AgIAAGsAAAAAAAAAAAAMwHoAAABXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T15:20:54.856Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "rostrum.cs",
-              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Objects\\rostrum.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Objects\\rostrum.cs",
-              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Objects\\rostrum.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Objects\\rostrum.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwC4AAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T18:00:58.432Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "SecurityGate.cs",
-              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Gate\\SecurityGate.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Gate\\SecurityGate.cs",
-              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Gate\\SecurityGate.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Gate\\SecurityGate.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwB8AAABDAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-13T12:43:58.825Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "DeadManager.cs",
-              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Menu\\DeadManager.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Menu\\DeadManager.cs",
-              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Menu\\DeadManager.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Menu\\DeadManager.cs",
-              "ViewState": "AgIAAGAAAAAAAAAAAAAowHYAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-11T15:36:05.32Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "KeyPad.cs",
-              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Gate\\KeyPad.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Gate\\KeyPad.cs",
-              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Gate\\KeyPad.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Gate\\KeyPad.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAYwCwAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T10:27:38.157Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "PlayerHealth.cs",
-              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Player\\PlayerHealth.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerHealth.cs",
-              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Player\\PlayerHealth.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerHealth.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-21T14:04:47.215Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "MenuManager.cs",
-              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Menu\\MenuManager.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Menu\\MenuManager.cs",
-              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Menu\\MenuManager.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Menu\\MenuManager.cs",
-              "ViewState": "AgIAAHMAAAAAAAAAAAA0wIcAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-11T14:43:43.505Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "Auto02.cs",
               "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Menu\\Auto02.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Menu\\Auto02.cs",
@@ -326,7 +248,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "Auto01.cs",
               "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Menu\\Auto01.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Menu\\Auto01.cs",
@@ -338,19 +260,57 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 1,
+              "Title": "rostrum.cs",
+              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Objects\\rostrum.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Objects\\rostrum.cs",
+              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Objects\\rostrum.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Objects\\rostrum.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:00:58.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GetKey.cs",
+              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Objects\\GetKey.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Objects\\GetKey.cs",
+              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Objects\\GetKey.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Objects\\GetKey.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwCkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T09:12:58.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MenuManager.cs",
+              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Menu\\MenuManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Menu\\MenuManager.cs",
+              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Menu\\MenuManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Menu\\MenuManager.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAA0wIcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T14:43:43.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "ZombieSleeper.cs",
               "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Enemy\\ZombieSleeper.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\ZombieSleeper.cs",
               "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Enemy\\ZombieSleeper.cs",
               "RelativeToolTip": "Assets\\Scripts\\Enemy\\ZombieSleeper.cs",
-              "ViewState": "AgIAAFQAAAAAAAAAAAAIwF8AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwF8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-11T13:14:17.309Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "PlayerRay.cs",
               "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Player\\PlayerRay.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerRay.cs",
@@ -362,7 +322,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "SettingsUI.cs",
               "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Menu\\SettingsUI.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Menu\\SettingsUI.cs",
@@ -374,19 +334,102 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "GetKey.cs",
-              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Objects\\GetKey.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Objects\\GetKey.cs",
-              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Objects\\GetKey.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Objects\\GetKey.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "DocumentIndex": 12,
+              "Title": "PlayerHealth.cs",
+              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Player\\PlayerHealth.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerHealth.cs",
+              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Player\\PlayerHealth.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerHealth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-14T09:12:58.973Z"
+              "WhenOpened": "2025-07-21T14:04:47.215Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 3,
+              "Title": "Destroyer.cs",
+              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Sequence\\Destroyer.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Sequence\\Destroyer.cs",
+              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Sequence\\Destroyer.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Sequence\\Destroyer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:11:22.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "KeyPad.cs",
+              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Gate\\KeyPad.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Gate\\KeyPad.cs",
+              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Gate\\KeyPad.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Gate\\KeyPad.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T10:27:38.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DeadManager.cs",
+              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Menu\\DeadManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Menu\\DeadManager.cs",
+              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Menu\\DeadManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Menu\\DeadManager.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAowHYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T15:36:05.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetAmmo.cs",
+              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Objects\\GetAmmo.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Objects\\GetAmmo.cs",
+              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Objects\\GetAmmo.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Objects\\GetAmmo.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T14:25:34.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SecurityGate.cs",
+              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Gate\\SecurityGate.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Gate\\SecurityGate.cs",
+              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Gate\\SecurityGate.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Gate\\SecurityGate.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwB8AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:43:58.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CrossPlatformInputInitialize.cs",
+              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Standard\u002BAssets\\Editor\\CrossPlatformInput\\CrossPlatformInputInitialize.cs",
+              "RelativeDocumentMoniker": "Assets\\Standard\u002BAssets\\Editor\\CrossPlatformInput\\CrossPlatformInputInitialize.cs",
+              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Standard\u002BAssets\\Editor\\CrossPlatformInput\\CrossPlatformInputInitialize.cs",
+              "RelativeToolTip": "Assets\\Standard\u002BAssets\\Editor\\CrossPlatformInput\\CrossPlatformInputInitialize.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T15:20:54.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Opening.cs",
+              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Sequence\\Opening.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Sequence\\Opening.cs",
+              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Sequence\\Opening.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Sequence\\Opening.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAUwC8AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T07:03:51.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
               "Title": "FirstPersonController.cs",
               "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Standard\u002BAssets\\Characters\\FirstPersonCharacter\\Scripts\\FirstPersonController.cs",
               "RelativeDocumentMoniker": "Assets\\Standard\u002BAssets\\Characters\\FirstPersonCharacter\\Scripts\\FirstPersonController.cs",
@@ -398,7 +441,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 18,
               "Title": "ZombieWakeArea.cs",
               "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Enemy\\ZombieWakeArea.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\ZombieWakeArea.cs",
@@ -407,18 +450,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-11T13:12:37.94Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "GetAmmo.cs",
-              "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Objects\\GetAmmo.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Objects\\GetAmmo.cs",
-              "ToolTip": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Objects\\GetAmmo.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Objects\\GetAmmo.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAUwCgAAABMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-09T14:25:34.983Z"
             },
             {
               "$type": "Document",
@@ -458,7 +489,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 17,
               "Title": "EnemyHealth.cs",
               "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Enemy\\EnemyHealth.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyHealth.cs",
@@ -470,7 +501,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 48,
               "Title": "FireLight.cs",
               "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Standard\u002BAssets\\ParticleSystems\\Scripts\\FireLight.cs",
               "RelativeDocumentMoniker": "Assets\\Standard\u002BAssets\\ParticleSystems\\Scripts\\FireLight.cs",
@@ -494,7 +525,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 19,
               "Title": "GetPistol.cs",
               "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Objects\\GetPistol.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Objects\\GetPistol.cs",
@@ -518,7 +549,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "HeadShot.cs",
               "DocumentMoniker": "C:\\Users\\nurgu\\Unity_Games\\Zombie Game\\Assets\\Scripts\\Enemy\\HeadShot.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\HeadShot.cs",
