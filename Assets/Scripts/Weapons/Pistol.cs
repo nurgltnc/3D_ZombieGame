@@ -40,8 +40,7 @@ public class Pistol : MonoBehaviour
 
     public GameObject headShootBloodEffect;
     public float headShootDamage = 50f;
-    public GameObject head;
-    public GameObject blood;
+    
     void Start()
     {
         UpdateAmmoUI();
@@ -50,7 +49,7 @@ public class Pistol : MonoBehaviour
         muzzleFlash.Stop();
         //EnemyHealth[] enemies = FindObjectsByType<EnemyHealth>(FindObjectsSortMode.None);
         enemy = FindFirstObjectByType<EnemyHealth>();
-        blood.SetActive(false);
+        
     }
 
     void Update()
@@ -109,14 +108,13 @@ public class Pistol : MonoBehaviour
                 if (enemy.enemyHealth < headShootDamage)
                 {
                     
-                    Instantiate(headShootBloodEffect, hit.point, transform.rotation);
-                    blood.SetActive(true);
+                    
                     if (enemy != null)
                     {
                         enemy.ReduceHealth(headShootDamage);
                     }
                     hit.transform.gameObject.SetActive(false);
-                    head.SetActive(false);
+                   
                 }
                 else
                 {
