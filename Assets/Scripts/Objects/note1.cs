@@ -36,6 +36,7 @@ public class note1 : MonoBehaviour
     {
         if (theDistance <= 2f)
         {
+            Debug.Log("distance");
             actionKey.SetActive(true);
             activeCross.SetActive(true);
 

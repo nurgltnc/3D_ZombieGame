@@ -1,21 +1,43 @@
+
 # Unity generated folders
-[Ll]ibrary/
-[Tt]emp/
-[Oo]bj/
-[Bb]uild/
-[Bb]uilds/
-[Ll]ogs/
-UserSettings/
-MemoryCaptures/
-Assets/_AssetPacks/
-Assets/ThirdParty/
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+.utmp/
+*.log
+
+# External asset packs
+/Assets/_AssetPacks/
+/Assets/ThirdParty/
+/Assets/RockFREE/
+/Assets/AssetStoreTools*
 
 # IDE files
+.vs/
+.idea/
+.vscode/
 *.csproj
 *.sln
+*.slnx
 *.user
+*.userprefs
+*.suo
+*.pidb
+*.booproj
+*.svd
+*.opendb
+*.VC.db
+
+# Unity packages
 *.unitypackage
 
 # OS files
 .DS_Store
 Thumbs.db
+Desktop.ini

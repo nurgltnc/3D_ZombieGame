@@ -35,7 +35,7 @@ public class ExitLevel : MonoBehaviour
         {
             if (theDistance < 2)
             {
-                SceneManager.LoadScene(2);
+                SceneManager.LoadScene(4);
             }
         }
     }

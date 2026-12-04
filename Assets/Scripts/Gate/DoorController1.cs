@@ -31,10 +31,10 @@ public class DoorController1 : MonoBehaviour
         obstacle = GetComponent<NavMeshObstacle>();
         if (obstacle == null) obstacle = gameObject.AddComponent<NavMeshObstacle>();
         obstacle.carving = true;
-        obstacle.carveOnlyStationary = false; // istersen true yapabilirsin
+        obstacle.carveOnlyStationary = false; 
         obstacle.enabled = !isOpen;           // kapalýyken engel açýk
 
-        // Döndürme davranýþýný kapatýyoruz; kapý sadece kayacak
+        
         // (startRot'u koruyoruz)
     }
 

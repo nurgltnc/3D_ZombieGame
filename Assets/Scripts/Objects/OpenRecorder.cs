@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Security.Cryptography;
 using UnityEngine;
 
@@ -31,10 +32,17 @@ public class OpenRecorder : MonoBehaviour
     {
         
         if (!inside) return;
+        if (isOpen)
+        {
+            activisionKey?.SetActive(false);
+            activisionText?.SetActive(false);
+        }
+        else
+        {
+            activisionKey?.SetActive(true);
+            activisionText?.SetActive(true);
+        }
         
-        // Prompt açýk kalsýn
-        activisionKey?.SetActive(true);
-        activisionText?.SetActive(true);
 
         if (Input.GetKeyDown(KeyCode.E) && !isOpen)
         {
@@ -43,9 +51,7 @@ public class OpenRecorder : MonoBehaviour
 
             if (anim && OpenClip)
             {
-                Debug.Log($"Play clip: {OpenClip.name}");
-                anim.Play(OpenClip.name); // klibin gerçek adý
-                isOpen = true;
+                StartCoroutine(OpenRec());
             }
             else
             {
@@ -56,7 +62,7 @@ public class OpenRecorder : MonoBehaviour
 
     void OnTriggerEnter(Collider other)
     {
-        inside = true;            // Þimdilik tag filtreleme YOK
+        inside = true;            
         Debug.Log("ENTERR");
     }
 
@@ -66,5 +72,13 @@ public class OpenRecorder : MonoBehaviour
         activisionKey?.SetActive(false);
         activisionText?.SetActive(false);
         Debug.Log("EXIT");
+    }
+
+    IEnumerator OpenRec()
+    {
+        Debug.Log($"Play clip: {OpenClip.name}");
+        anim.Play(OpenClip.name); 
+        yield return new WaitForSeconds(1.5f);
+        isOpen = true;
     }
 }
